@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pymongo
+passlib[bcrypt]
+python-jose[cryptography]
+pydantic
+streamlit
+requests
+bcrypt
